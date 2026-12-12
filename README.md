@@ -13,10 +13,25 @@ recouper des informations, et transmettre ce qui sert à décider.
 
 ## Projets
 
+**[Mistral gagnant](https://github.com/hibatrabelsi-jpg/mistral-gagnant)**
+Prévision de la pollution aux particules fines (PM10) à Marseille. Collecte quotidienne
+automatisée depuis une API (GitHub Actions), base PostgreSQL, modèle de prévision qui bat
+la référence de 7,6 %, et API Flask. Les jours de mistral, la pollution baisse d'environ 40 %.
+Python, SQL, scikit-learn.
+
 **[Airbnb Strategy Lab](https://github.com/hibatrabelsi-jpg/airbnb-strategy-lab)**
 Analyse du marché Airbnb à New York, 48 895 annonces. Nettoyage, analyse exploratoire,
 prédiction du juste prix par Random Forest (MAE 45 $) et détecteur de biens sous-évalués.
 Python, pandas, scikit-learn.
+
+**[Hello DBMS+](https://github.com/hibatrabelsi-jpg/hello-dbms)**
+Des bases du SQL à une application : veille sur les bases de données, neuf séries de
+requêtes (jointures, agrégats, sous-requêtes, clés étrangères), puis un calculateur
+d'empreinte carbone de l'électricité par pays. Python, MySQL, Flask.
+
+**[Dr Death](https://github.com/hibatrabelsi-jpg/dr-death)**
+Dashboard Power BI sur les victimes du médecin Harold Shipman : qui étaient-elles, et
+quand sont-elles mortes ? Nettoyage dans Power Query, cinq visualisations interactives.
 
 **[Travel Intelligence Platform](https://github.com/hibatrabelsi-jpg/travel-intelligence-platform-public)**
 Plateforme d'aide à la décision pour les voyageurs. Vitrine publique du projet : vision,
